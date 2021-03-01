@@ -1,5 +1,5 @@
 # How alive is the project?
-This project is pretty popular, is being watcher by 3.4k people, has 53.7k stars on github and has around 33k forks. And the project has a fairly high ammount of monthly activity.
+Shopizer is an almost popular project, but not as popular as the other selected project of our team. it has 280 watchers, 2k stars, and it has been forked 1.9k times. The following graph demonstrates the monthly activity on the project.
 
 ![Contributions](https://cdn.discordapp.com/attachments/765241777673994240/815670526239834232/unknown.png)
 
