@@ -1,2 +1,3 @@
 Welcome to the shopizer wiki!
-https://github.com/sadra-fa/shopizer/wiki/Project-Description
+
+[Description of the project](https://github.com/sadra-fa/shopizer/wiki/Project-Description)
