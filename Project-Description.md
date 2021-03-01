@@ -1,5 +1,5 @@
 # How alive is the project?
-Shopizer is an almost popular project, but not as popular as the other selected project of our team. it has 280 watchers, 2k stars, and it has been forked 1.9k times. The following graph demonstrates the monthly activity on the project.
+Shopizer is an almost popular project, but not as popular as the other selected project by our team. it has 280 watchers, 2k stars, and it has been forked 1.9k times.
 
 ![Contributions](https://cdn.discordapp.com/attachments/765241777673994240/815670526239834232/unknown.png)
 
